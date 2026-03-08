@@ -57,7 +57,7 @@ jobs:
 
           Write-Host ""
           Write-Host "================================="
-          Write-Host " RDP NAME : DEVXRDP"
+          Write-Host " RDP NAME : DEVXRDPXP"
           Write-Host " RDP IP   : $ip"
           Write-Host " USER     : DEVXRDP"
           Write-Host "================================="
